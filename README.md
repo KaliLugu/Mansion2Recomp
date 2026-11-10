@@ -1,4 +1,8 @@
-# SwitchRecomp
+# Luigi's Mansion 2 Recomp
+<img width="1557" height="872" alt="image" src="https://github.com/user-attachments/assets/8dba050e-ba7c-4cfc-b41d-00e74f9d8a99" />
+<img width="1032" height="432" alt="image" src="https://github.com/user-attachments/assets/76a62e51-a890-4d09-a42e-4bae168fa197" />
+<img width="853" height="480" alt="image" src="https://github.com/user-attachments/assets/d67bb762-4858-4470-91d8-ef93e3dce6b0" />
+
 
 Static recompiler for Nintendo Switch games, by MZ Labs. The game code (ExeFS) is translated from ARM64 to C once
 and compiled into a native module. A C runtime emulates the Horizon OS services and the Maxwell GPU, with an OpenGL
