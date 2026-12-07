@@ -1,6 +1,11 @@
 #!/bin/sh
 # SwitchRecomp.exe (the tool). needs the SDL2, SDL2_ttf and SDL2_image mingw devel packages in $SDLW
 cd "$(dirname "$0")"
+if ! command -v x86_64-w64-mingw32-gcc >/dev/null 2>&1; then
+  echo "build_tool.sh cross-builds the Windows tool and needs mingw (x86_64-w64-mingw32-gcc)."
+  echo "For the Linux tool run tool/build_tool_linux.sh."
+  exit 1
+fi
 SDLW=${SDLW:-./deps}
 I="-I$SDLW/SDL2-2.30.9/x86_64-w64-mingw32/include/SDL2 -I$SDLW/SDL2_ttf-2.22.0/x86_64-w64-mingw32/include/SDL2 -I$SDLW/SDL2_image-2.8.2/x86_64-w64-mingw32/include/SDL2"
 L="-L$SDLW/SDL2-2.30.9/x86_64-w64-mingw32/lib -L$SDLW/SDL2_ttf-2.22.0/x86_64-w64-mingw32/lib -L$SDLW/SDL2_image-2.8.2/x86_64-w64-mingw32/lib"

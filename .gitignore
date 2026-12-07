@@ -20,6 +20,7 @@ tools/tcc/
 w64devkit/
 _downloads/
 tool/deps/
+/lib/
 
 # provided by the user: game dumps, keys, firmware (never commit these)
 games/

@@ -54,7 +54,7 @@ separate recompiler. The plan and its progress are in `AARCH32.md`.
 | Where | What | Why there |
 | --- | --- | --- |
 | root | `switchrecomp.py`, `nxloader.py`, `a64.py`, `a32.py`, `codegen.py` | `switchrecomp.py` finds `runtime/`, `bin/`, `gcc/`, `tcc/` and `python/` next to itself (`HERE`), and the modules import each other by name. Moving them breaks the build. |
-| root | `Install.bat`, `build_runtime.bat` | They `cd` to their own folder and use paths relative to the root (`python\`, `gcc\`, `tool\get_deps.py`). |
+| root | `Install.bat` / `Install.sh`, `build_runtime.bat` / `build_runtime.sh` | They `cd` to their own folder and use paths relative to the root (`python\`, `gcc\`, `tool\get_deps.py`). |
 | root | `README.md`, `README.txt`, `LICENSE.txt`, `NOTICE.txt` | `README.txt` is the player manual, shipped next to the executable. The license files are named in every source file's header and must be easy to find. |
 | `docs/` | Developer guide, changelog, AArch32 notes, regression checklist, this file | Documentation for people working on the code, not needed at run time. |
 | `scripts/` | `brt.py`, `tools_sym.py` | Small development helpers, not part of the recompiler. They add the root to `sys.path` and work from any folder. |
