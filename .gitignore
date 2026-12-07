@@ -6,6 +6,7 @@ bin/
 *.dll
 *.so
 *.bin
+*.rsp
 SwitchRecomp.exe
 anygame.exe
 runtime/snxvk/obj_*/
@@ -15,11 +16,37 @@ runtime/snxvk/deps/
 python/
 gcc/
 tcc/
+tools/tcc/
+w64devkit/
+_downloads/
 tool/deps/
 
-# games and their output
+# provided by the user: game dumps, keys, firmware (never commit these)
 games/
+exefs/
+romfs/
+*.nca
+*.nsp
+*.nsz
+*.xci
+*.xcz
+*.nso
+*.nro
+*.npdm
+*.keys
+prod.keys
+title.keys
+dev.keys
+firmware/
+
+# per-game output, settings and logs
+*_data/
 captures/
+vulkan_native/
+threads.txt
+performance.txt
+game_output.txt
+vk_trace.txt
 *.log
 *.ini
 

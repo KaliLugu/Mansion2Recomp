@@ -1,5 +1,5 @@
 SwitchRecomp v190
-See CHANGELOG_v190.txt for how to install and the music settings.
+See docs/CHANGELOG_v190.txt for how to install and the music settings.
 
 SwitchRecomp - static recompiler for Nintendo Switch games (ARM64 -> C -> native)
 ================================================================================

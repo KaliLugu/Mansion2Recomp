@@ -11,18 +11,25 @@ renderer and an optional Vulkan renderer on Windows. The game data (RomFS) is re
 This repository has the source only. No games, keys or firmware are included, and none are downloaded.
 
 Player manual (recompiling a game, controls, `.ini` options): `README.txt`.
-Code layout, logs, F5 traces and code style: `DEVELOPER_GUIDE.md`.
-Changes: `CHANGELOG_v190.txt`.
+Code layout, logs, F5 traces and code style: `docs/DEVELOPER_GUIDE.md`.
+Changes: `docs/CHANGELOG_v190.txt`.
+Design choices and repository layout: `docs/DESIGN.md`.
 
 ## Layout
 
 | Path | Contents |
 | --- | --- |
-| `switchrecomp.py`, `a64.py`, `codegen.py`, `nxloader.py`, `brt.py`, `tools_sym.py` | The recompiler (Python 3) |
+| `switchrecomp.py`, `a64.py`, `a32.py`, `codegen.py`, `nxloader.py` | The recompiler (Python 3) |
+| `scripts/` | Dev helpers: `brt.py` (builds the Linux x11 runtime), `tools_sym.py` (address to symbol) |
+| `docs/` | Developer guide, changelog, AArch32 notes, regression checklist |
+| `Install.bat`, `build_runtime.bat` | Windows helpers: download Python/GCC, build the win32 runtime |
 | `runtime/` | The runtime (C): kernel, IPC, services, GPU, audio, video, window backends |
 | `runtime/snxvk/` | The optional Vulkan renderer (GPL-3.0, see `runtime/snxvk/README.txt`) |
 | `tool/` | The GUI (`SwitchRecomp.exe`), `Install.bat` / `Install.sh` helpers, `get_deps.py` |
-| `tests/` | Unit and regression tests (`REGRESSION.md`) |
+| `tests/` | Unit and regression tests (`docs/REGRESSION.md`) |
+
+`runtime/`, `tool/` and `tests/` come from upstream SwitchRECOMP v190, brought up to this recompiler's ABI. The
+AArch32 runtime parts are not in this repository yet: see `docs/DESIGN.md`.
 
 ## Building
 
